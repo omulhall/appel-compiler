@@ -16,4 +16,4 @@ and exp =
 val prog : stm
 val maxargs : stm -> int
 val lookup : table * id -> int
-val interp : stm -> unit
+(* val interp : stm -> unit *)

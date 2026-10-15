@@ -1,3 +1,2 @@
 (test
- (name test_appel_compiler)
- (libraries appel_compiler))
+ (name test_appel_compiler))

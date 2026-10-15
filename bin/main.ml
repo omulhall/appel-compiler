@@ -49,7 +49,7 @@ let lookup (table, id) =
   let find_id = List.find (fun (this_id, _) -> this_id = id) (List.rev table) in
   snd find_id
 
-let interp stm =
+(* let interp stm =
   let rec interp_stm (stm, table) : table =
     match stm with
     | AssignStm (id, exp) ->
@@ -88,8 +88,6 @@ let interp stm =
         let stm_table = interp_stm (stm, table) in
         interp_exp (exp, stm_table)
   in
-  interp_stm (stm, [ ("", 0) ])
+  interp_stm (stm, [ ("", 0) ]) *)
 
-let () =
-  let prog_maxargs = maxargs prog in
-  Printf.printf "%d\n" prog_maxargs
+let () = Parse.parse_file "test.tig"

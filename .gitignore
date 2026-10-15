@@ -1,6 +1,10 @@
 .vscode/
 .zed/
 _build/
+_opam/
 
 exercises/_build/
 exercises/_opam/
+exercises/.DS_Store
+
+lib/.DS_Store

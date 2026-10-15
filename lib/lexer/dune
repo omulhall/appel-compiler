@@ -1,0 +1,5 @@
+(ocamllex lexer)
+
+(library
+ (name lexer)
+ (libraries token))
