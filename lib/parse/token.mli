@@ -44,4 +44,6 @@ type t =
   | Id of string
   | Eof
 
+type program = Program of t list
+
 val tokenise : t -> string

@@ -90,4 +90,23 @@ let lookup (table, id) =
   in
   interp_stm (stm, [ ("", 0) ]) *)
 
-let () = Parse.parse_file "test.tig"
+(* let program = Parse.Interface.parse_file "test.tig"
+
+let rec print_program = function
+  | Parse.Ast.Program p -> ( match p with exps -> print_exps exps)
+
+and print_exps = function
+  | exp :: exps -> (
+      match exp with
+      | Parse.Ast.Int i ->
+          print_int i;
+          print_exps exps
+      | Parse.Ast.Id i ->
+          print_string i;
+          print_exps exps
+      | Parse.Ast.String s ->
+          print_string s;
+          print_exps exps)
+  | [] -> print_endline "The program is empty!" *)
+
+let () = Parse.Interface.parse_file "prog.tig"
