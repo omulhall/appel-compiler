@@ -1,4 +1,4 @@
 (ocamllex lexer)
 
 (library
-  (name lexer))
+ (name lexer))
