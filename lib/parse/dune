@@ -1,9 +1,0 @@
-(ocamllex lexer)
-
-(menhir
- (modules parser)
- (flags --dump))
-
-(library
- (name parse)
- (modules parser lexer ast interface))

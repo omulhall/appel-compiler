@@ -1,5 +1,0 @@
-(library
- (name bst)
- (inline_tests)
- (preprocess
-  (pps ppx_expect)))
