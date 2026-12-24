@@ -26,8 +26,6 @@ open Lexing
   print_tokens () *)
 
 let parse_file file_name =
-  Format.printf "File name: %s\n" file_name;
-  Format.print_flush ();
   let file = open_in file_name in
   let buf = Lexing.from_channel file in
   match Parser.program Lexer.token buf with

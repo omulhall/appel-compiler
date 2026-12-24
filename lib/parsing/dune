@@ -1,0 +1,11 @@
+(ocamllex lexer)
+
+(menhir
+ (modules parser)
+ (flags --dump))
+
+(library
+ (name parsing)
+ (modules parser lexer ast interface)
+ (inline_tests)
+ (preprocess (pps ppx_inline_test ppx_expect ppx_assert)))

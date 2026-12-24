@@ -1,2 +1,4 @@
-(test
- (name test_appel_compiler))
+(cram
+  (deps
+    %{bin:appel-compiler}
+    (glob_files programs/*.tig)))
